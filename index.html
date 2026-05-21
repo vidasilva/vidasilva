@@ -1,32 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vidasilva</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio CV for Vitor Davi Gomes da Silva, Software Developer focused on Java, REST APIs, desktop applications, and Linux-based development.">
+  <title>Vitor Davi Gomes da Silva | Software Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  <body>
-    <main>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Portfolio CV</p>
       <h1>Vitor Davi Gomes da Silva</h1>
       <h2>Software Developer</h2>
-      <ul>
-        <li><a href="https://github.com/vidasilva">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/vidasilva">LinkedIn</a></li>
-      </ul>
-      <h2>Resume</h2>
-      <p>Software developer with a technical background, focused on Java. Practical experience developing open-source projects, with expertise in version control (Git) and solving logic problems.</p>
-      <h2>Technical Skills</h2>
-      <ul>
-        <li><b>Languages:</b> Java, JavaScript, Lua, Bash</li>
-        <li><b>Tools & Technologies:</b> Git, MySQL, HTML, CSS, Vim, Linux</li>
-        <li><b>Core Concepts:</b> CRUD, REST APIs, Data Structures, OOP, UI/UX Fundamentals</li>
-      </ul>
-      <h2>Education</h2>
-      <p><b>Technical Degree in </b> Software Development — SenacRS, 2024</p>
-    </main>
-  </body>
+      <p class="summary">
+        Software developer focused on Java, REST APIs, desktop applications, and Linux-based development environments.
+        Practical experience building inventory systems, Spring Boot APIs, responsive front-end pages, and personal
+        tooling for an Arch Linux/Hyprland workflow.
+      </p>
+      <nav class="links" aria-label="Professional links">
+        <a href="https://github.com/vidasilva">GitHub</a>
+        <a href="https://linkedin.com/in/vidasilva">LinkedIn</a>
+        <a href="mailto:vidasilva.g42@gmail.com">Email</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <article>
+          <h3>Languages</h3>
+          <p>Java, Kotlin, JavaScript, Lua, Bash, HTML, CSS/SCSS</p>
+        </article>
+        <article>
+          <h3>Backend</h3>
+          <p>Spring Boot, Spring Web MVC, Spring Data JPA, Jakarta Validation, REST APIs</p>
+        </article>
+        <article>
+          <h3>Desktop & UI</h3>
+          <p>JavaFX, FXML, Java Swing, Bootstrap 5, responsive layouts</p>
+        </article>
+        <article>
+          <h3>Databases</h3>
+          <p>SQLite, SQLCipher-compatible SQLite, H2, MariaDB/MySQL, Hibernate, JDBC</p>
+        </article>
+        <article>
+          <h3>Tools</h3>
+          <p>Git, Maven, Gradle, Linux, Vim/Neovim, Hyprland</p>
+        </article>
+        <article>
+          <h3>Core Concepts</h3>
+          <p>OOP, CRUD, MVC/layered architecture, authentication, authorization, validation</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>JnventoryFX</h3>
+          <a href="https://github.com/vidasilva/jnventoryfx">Repository</a>
+        </div>
+        <p class="project-subtitle">JavaFX inventory system for car parts retail</p>
+        <p>
+          Desktop application prototype for managing car parts, suppliers, sales, users, warehouse locations, audit logs,
+          and role-based access. Built to demonstrate a realistic layered JavaFX structure for a portfolio project.
+        </p>
+        <ul>
+          <li>Implemented authentication with PBKDF2-SHA256 password hashing, per-user salts, temporary passwords, and first-login password changes.</li>
+          <li>Added role-based permissions for admin, manager, cashier, and warehouse workflows.</li>
+          <li>Built inventory, sales, supplier, warehouse address, low-stock warning, validation, and audit-log features.</li>
+          <li>Uses SQLite through a SQLCipher-compatible encrypted database setup.</li>
+        </ul>
+        <p class="tech">Java 21 · JavaFX 21 · FXML · Maven · SQLite · SQLCipher-compatible JDBC · MVC-inspired architecture</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Jibrary</h3>
+          <a href="https://github.com/vidasilva/jibrary">Repository</a>
+        </div>
+        <p class="project-subtitle">Java REST API prototype for a library system</p>
+        <p>
+          Spring Boot REST API created to demonstrate Java backend fundamentals: controllers, services, repositories,
+          entities, DTOs, validation, exception handling, and database persistence.
+        </p>
+        <ul>
+          <li>Implemented CRUD endpoints for authors, books, members, and loans.</li>
+          <li>Added loan creation and book-return flows, including availability checks.</li>
+          <li>Configured H2 for development and seeded sample data for fast testing.</li>
+          <li>Documented endpoint structure and example API requests.</li>
+        </ul>
+        <p class="tech">Java 21 · Spring Boot · Spring Web MVC · Spring Data JPA · Jakarta Validation · H2 · Gradle</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>MyInventory</h3>
+          <a href="https://github.com/vidasilva/MyInventory">Repository</a>
+        </div>
+        <p class="project-subtitle">Java Swing inventory management application</p>
+        <p>
+          Academic desktop application developed as a final project for a Software Development technical course. It shows
+          foundational experience with GUI development, relational databases, persistence, and application layering.
+        </p>
+        <ul>
+          <li>Built product, supplier, and sales management workflows for small retail operations.</li>
+          <li>Used MariaDB/MySQL persistence with Hibernate and a relational database structure.</li>
+          <li>Included login functionality for different employee privilege levels.</li>
+          <li>Automated schema and seed setup with Maven SQL tooling.</li>
+        </ul>
+        <p class="tech">Java 11 · Java Swing · Maven · MariaDB/MySQL · Hibernate</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Hotel Landing Page</h3>
+          <a href="https://github.com/vidasilva/first-bootstrap-lab">Repository</a>
+        </div>
+        <p class="project-subtitle">Responsive Bootstrap landing page</p>
+        <p>
+          Front-end landing page for a regional hotel, built from a wireframe as part of a Software Development technical
+          course. The project focuses on responsive layout, custom theming, and clean visual structure.
+        </p>
+        <ul>
+          <li>Created a mobile-first responsive layout with Bootstrap's grid system.</li>
+          <li>Customized Bootstrap using SASS/SCSS variables and theme extensions.</li>
+          <li>Built structured sections for hotel presentation, room options, and reservation intake.</li>
+        </ul>
+        <p class="tech">HTML5 · Bootstrap 5 · SASS/SCSS · JavaScript · GitHub Pages</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Spotifree</h3>
+          <span class="project-meta">Android project</span>
+        </div>
+        <p class="project-subtitle">Local music player prototype</p>
+        <p>
+          Android music player prototype for scanning and playing local audio files from the user's Music folder, with a
+          Kotlin-based UI and media playback logic.
+        </p>
+        <ul>
+          <li>Implemented device music scanning through Android MediaStore.</li>
+          <li>Handled Music/ and nested Music/* directories while avoiding duplicate entries.</li>
+          <li>Worked through Android version compatibility concerns for Android 10-14+.</li>
+        </ul>
+        <p class="tech">Kotlin · Jetpack Compose · Android MediaStore · ExoPlayer/Media playback</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Dotfiles</h3>
+          <a href="https://github.com/vidasilva/dotfiles">Repository</a>
+        </div>
+        <p class="project-subtitle">Personal Linux configuration system</p>
+        <p>
+          Personal configuration files for an Arch Linux desktop workflow, showing comfort with Linux customization,
+          shell tooling, editor configuration, window-manager setup, and theme migration.
+        </p>
+        <ul>
+          <li>Maintains configurations for Hyprland, Waybar, Kitty, Neovim, Zsh, Starship, Wofi, Dunst, and themes.</li>
+          <li>Includes Lua, shell scripting, CSS, and related configuration formats.</li>
+          <li>Documents a practical developer environment instead of letting defaults commit crimes against taste.</li>
+        </ul>
+        <p class="tech">Lua · Shell/Bash · CSS · GLSL · Linux · Hyprland · Neovim</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Personal Portfolio Website</h3>
+          <a href="https://github.com/vidasilva/vidasilva">Repository</a>
+        </div>
+        <p class="project-subtitle">Static professional profile and CV page</p>
+        <p>
+          Static portfolio site used as a professional hub for contact links, technical skills, education, and project
+          highlights. Built for GitHub Pages with semantic HTML and custom CSS.
+        </p>
+        <ul>
+          <li>Uses a lightweight HTML/CSS structure with responsive styling.</li>
+          <li>Highlights practical projects, education, and technologies in one recruiter-friendly page.</li>
+          <li>Serves as the public entry point for the rest of the portfolio.</li>
+        </ul>
+        <p class="tech">HTML5 · CSS3 · GitHub Pages · Responsive Design</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <p><strong>Technical Degree in Software Development</strong> — SenacRS, 2024</p>
+    </section>
+  </main>
+</body>
 
 </html>
